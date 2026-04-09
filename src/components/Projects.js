@@ -63,7 +63,7 @@ const Projects = () => {
 
         </div>
 
-        {/* PROJECT */}
+         {/* PROJECT */}
         <div className="project-row">
           
           <div className="project-image">
@@ -71,32 +71,31 @@ const Projects = () => {
           </div>
 
           <div className="project-content">
-            <h3>E-Commerce Website</h3>
+            <h3>Portfolio Website</h3>
 
             <p>
-              Full-stack e-commerce application with authentication,
-              cart system, and dynamic product management.
+              A modern portfolio built with React featuring smooth animations,
+              clean UI design, and fully responsive layout.
             </p>
 
             <div className="skill-tags">
               <span>React</span>
-              <span>Node.js</span>
-              <span>MongoDB</span>
+              <span>CSS</span>
+              <span>Vercel</span>
             </div>
 
             <div className="project-buttons">
-              <a href="#" target="_blank" rel="noreferrer">
+              <a href="https://website-clone-react-project.vercel.app/" target="_blank" rel="noreferrer">
                 <FaExternalLinkAlt /> Live
               </a>
-              <a href="#" target="_blank" rel="noreferrer">
+              <a href="https://github.com/yourrepo" target="_blank" rel="noreferrer">
                 <FaGithub /> Code
               </a>
             </div>
           </div>
 
         </div>
-
-        {/* PROJECT */}
+ {/* PROJECT */}
         <div className="project-row">
           
           <div className="project-image">
@@ -104,24 +103,24 @@ const Projects = () => {
           </div>
 
           <div className="project-content">
-            <h3>Chat Application</h3>
+            <h3>Portfolio Website</h3>
 
             <p>
-              Real-time chat app with WebSocket integration,
-              user authentication, and modern UI.
+              A modern portfolio built with React featuring smooth animations,
+              clean UI design, and fully responsive layout.
             </p>
 
             <div className="skill-tags">
               <span>React</span>
-              <span>Socket.io</span>
-              <span>Express</span>
+              <span>CSS</span>
+              <span>Vercel</span>
             </div>
 
             <div className="project-buttons">
-              <a href="#" target="_blank" rel="noreferrer">
+              <a href="https://website-clone-react-project.vercel.app/" target="_blank" rel="noreferrer">
                 <FaExternalLinkAlt /> Live
               </a>
-              <a href="#" target="_blank" rel="noreferrer">
+              <a href="https://github.com/yourrepo" target="_blank" rel="noreferrer">
                 <FaGithub /> Code
               </a>
             </div>
